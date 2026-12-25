@@ -1,4 +1,30 @@
-# GitHub Repository Bootstrap
+# EntitySignalMesh
+
+Reusable entity and interaction primitives for resolving people, organizations, accounts, and assets; normalizing activity; managing reversible merges/splits; and building privacy-aware relationship timelines.
+
+EntitySignalMesh is a provisional working identity; it is not trademark-cleared and no external identifier is reserved. This repository records a shared capability concept. A standalone package, SDK, or service boundary and its canonical ownership are not established.
+
+## Product overview
+
+The concept focuses on reusable entity-resolution and interaction primitives. Consuming products retain ownership of domain-specific scoring, business rules, authorization, and decisions. Reversible changes, source provenance, and privacy boundaries are central requirements.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Current product status
+
+Consumer adoption, match quality, shared contract ownership, and production readiness have not been established. Architecture, algorithms, storage, integration, deployment, distribution, and release decisions remain open.
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
